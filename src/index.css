@@ -1,0 +1,86 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* High Contrast Color Palette */
+  --color-bg: #f0f0f0;       /* Light grey needed for outdoor glare reduction compared to pure white */
+  --color-text: #1a1a1a;     /* Almost black */
+  --color-primary: #0056b3;  /* Stark Blue */
+  --color-secondary: #007bff;/* Lighter Blue */
+  --color-success: #28a745;  /* Green */
+  --color-warning: #fd7e14;  /* Orange */
+  --color-danger: #dc3545;   /* Red */
+  --color-white: #ffffff;
+  
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center; /* Center horizontally if content is small, but mostly for full width */
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 600px; /* Mobile first, limit width on desktop */
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: var(--color-bg);
+  min-height: 100vh;
+  position: relative;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600; /* Bold for readability */
+  font-family: inherit;
+  background-color: var(--color-bg);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: var(--color-primary);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Scrollbar hiding for clean UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 4px;
+}
