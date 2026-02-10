@@ -55,10 +55,7 @@ Esta aplicación no requiere un servidor backend. Puedes ejecutarla localmente e
 ### Pasos
 
 1.  **Clonar el repositorio:**
-    ```bash
-    git clone [https://github.com/tu-usuario/cuentaturno.git](https://github.com/tu-usuario/cuentaturno.git)
-    cd cuentaturno
-    ```
+
 
 2.  **Instalar dependencias:**
     ```bash
